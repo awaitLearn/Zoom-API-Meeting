@@ -1,4 +1,4 @@
-# RU: 
+# Ru: 
 Перед запуском, обязательно установите Chrome Driver из https://developer.chrome.com/docs/chromedriver/downloads?hl=ru
 
 # En:
